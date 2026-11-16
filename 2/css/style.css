@@ -1,0 +1,384 @@
+/* Hanya gaya yang tidak tersedia di Bootstrap: palet, posisi fixed, animasi, dan komponen dock. */
+:root,
+[data-bs-theme] {
+    --bg: #DCE6E3;
+    --card: #F7F9F6;
+    --ink: #1E2B33;
+    --mute: #4F5F66;
+    --line: rgba(30, 43, 51, .12);
+    --teal: #2F7F79;
+    --on: #fff;
+    --mint: #CFE6E2;
+    --lav: #DAD3F7;
+    --sun: #F7E6A8;
+    --sky: #CFE3F5;
+    --sh: 0 10px 30px rgba(30, 43, 51, .08);
+    --p1: #1F4045;
+    --p2: #2E5F63;
+    --d: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+    --bs-body-font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --bs-body-line-height: 1.75;
+    --bs-body-bg: var(--bg);
+    --bs-body-color: var(--ink);
+    --bs-secondary-color: var(--mute);
+    --bs-border-color: var(--line)
+}
+
+[data-bs-theme=dark] {
+    --bg: #0D171A;
+    --card: #142428;
+    --ink: #E3EEEC;
+    --mute: #A3B6BA;
+    --line: rgba(227, 238, 236, .14);
+    --teal: #5FC2B8;
+    --on: #0D171A;
+    --mint: #1C3A3B;
+    --lav: #2A2745;
+    --sun: #3B3418;
+    --sky: #1B2C3D;
+    --sh: 0 10px 30px rgba(0, 0, 0, .35);
+    --p1: #0E2A2F;
+    --p2: #173E43
+}
+
+:root {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px)
+}
+
+:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px
+}
+
+h1,
+h2,
+h3,
+.font-display {
+    font-family: var(--d);
+    letter-spacing: -.02em
+}
+
+/* Warna */
+.bg-card {
+    background-color: var(--card) !important
+}
+
+.bg-mint {
+    background-color: var(--mint) !important
+}
+
+.bg-lav {
+    background-color: var(--lav) !important
+}
+
+.bg-sun {
+    background-color: var(--sun) !important
+}
+
+.bg-sky {
+    background-color: var(--sky) !important
+}
+
+.bg-teal {
+    background-color: var(--teal) !important
+}
+
+.text-teal {
+    color: var(--teal) !important
+}
+
+.text-butter {
+    color: #F7E6A8 !important
+}
+
+.border-mint {
+    border-color: var(--mint) !important
+}
+
+.grad-teal {
+    background: radial-gradient(circle at 15% 0, rgba(218, 211, 247, .32), transparent 48%), radial-gradient(circle at 100% 100%, rgba(247, 230, 168, .22), transparent 46%), linear-gradient(160deg, var(--p1), var(--p2))
+}
+
+.btn-teal {
+    --bs-btn-bg: var(--teal);
+    --bs-btn-color: var(--on);
+    --bs-btn-border-color: var(--teal);
+    --bs-btn-hover-bg: var(--teal);
+    --bs-btn-hover-color: var(--on);
+    --bs-btn-hover-border-color: var(--teal);
+    --bs-btn-active-bg: var(--teal);
+    --bs-btn-active-color: var(--on);
+    --bs-btn-active-border-color: var(--teal)
+}
+
+.btn-mint {
+    --bs-btn-bg: var(--mint);
+    --bs-btn-color: var(--ink);
+    --bs-btn-border-color: var(--mint);
+    --bs-btn-hover-bg: var(--mint);
+    --bs-btn-hover-color: var(--ink);
+    --bs-btn-hover-border-color: var(--mint);
+    --bs-btn-active-bg: var(--mint);
+    --bs-btn-active-color: var(--ink);
+    --bs-btn-active-border-color: var(--mint)
+}
+
+/* Komponen kecil */
+.sq {
+    width: 44px;
+    height: 44px
+}
+
+.lift {
+    transition: transform .25s, box-shadow .25s, background .2s, color .2s
+}
+
+.lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sh)
+}
+
+.soc:hover {
+    background: #fff !important;
+    color: #1F4045 !important
+}
+
+.mark-sun {
+    background: linear-gradient(transparent 62%, var(--sun) 62%);
+    padding: 0 .1em
+}
+
+.u-sun {
+    text-decoration-color: #F7E6A8;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 6px
+}
+
+.avatar-ring {
+    width: 150px;
+    height: 150px;
+    background: conic-gradient(from 200deg, #DAD3F7, #F7E6A8, #9ADBD2, #DAD3F7);
+}
+
+.face {
+    background: #EFF5F3;
+    color: #2F7F79
+}
+
+.face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.fact-k {
+    flex: 0 0 4.6rem
+}
+
+.pulse {
+    width: .55rem;
+    height: .55rem;
+    background: #8FE3B0;
+    animation: pulse 2.2s infinite
+}
+
+@keyframes pulse {
+    to {
+        box-shadow: 0 0 0 9px rgba(143, 227, 176, 0)
+    }
+}
+
+.fl {
+    animation: fl 6s ease-in-out infinite
+}
+
+.fl-1 {
+    right: 0;
+    top: 0
+}
+
+.fl-2 {
+    right: 14%;
+    top: 42%;
+    animation-delay: -2s
+}
+
+.fl-3 {
+    right: 2%;
+    bottom: 6%;
+    animation-delay: -4s
+}
+
+@keyframes fl {
+    50% {
+        transform: translateY(-12px)
+    }
+}
+
+.mq {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)
+}
+
+.mq ul {
+    width: max-content;
+    animation: mq 32s linear infinite
+}
+
+.mq:hover ul {
+    animation-play-state: paused
+}
+
+@keyframes mq {
+    to {
+        transform: translateX(-50%)
+    }
+}
+
+.band {
+    height: 96px
+}
+
+.deco {
+    position: absolute;
+    right: 12px;
+    bottom: -14px;
+    font-size: 6rem;
+    line-height: 1;
+    opacity: .25
+}
+
+.path-item::before {
+    content: "";
+    position: absolute;
+    left: -2.9rem;
+    top: 1.4rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 5px var(--card)
+}
+
+.sec {
+    max-width: 780px
+}
+
+/* Dock navigasi */
+.dock {
+    position: fixed;
+    z-index: 5;
+    background: color-mix(in srgb, var(--card) 82%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px)
+}
+
+.dock-link {
+    z-index: 1;
+    transition: color .25s
+}
+
+.dock-link:hover {
+    color: var(--ink) !important
+}
+
+.dock-link[aria-current] {
+    color: var(--on) !important
+}
+
+.thumb {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: var(--teal);
+    transition: transform .35s cubic-bezier(.3, .8, .3, 1), width .35s, height .35s
+}
+
+.tip {
+    background: var(--ink);
+    color: var(--card);
+    opacity: 0;
+    transition: opacity .2s, transform .2s
+}
+
+.dock-link:hover .tip,
+.dock-link:focus-visible .tip {
+    opacity: 1
+}
+
+@media (min-width:992px) {
+    .side {
+        position: fixed;
+        left: 24px;
+        top: calc(24px + env(safe-area-inset-top, 0px));
+        bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+        width: 340px;
+        overflow-y: auto;
+        scrollbar-width: none
+    }
+
+    .side::-webkit-scrollbar {
+        display: none
+    }
+
+    main {
+        margin-left: 364px;
+        padding: 0 128px 0 56px
+    }
+
+    .sec {
+        min-height: calc(100vh - 48px)
+    }
+
+    .dock {
+        right: 42px;
+        top: 50%;
+        transform: translateY(-50%)
+    }
+
+    .tip {
+        right: calc(100% + 14px);
+        top: 50%;
+        transform: translate(8px, -50%)
+    }
+
+    .dock-link:hover .tip,
+    .dock-link:focus-visible .tip {
+        transform: translate(0, -50%)
+    }
+}
+
+@media (max-width:991.98px) {
+    main {
+        padding: 0 1.5rem 6rem
+    }
+
+    .sec {
+        min-height: 80vh
+    }
+
+    .dock {
+        left: 12px;
+        right: 12px;
+        bottom: calc(12px + env(safe-area-inset-bottom, 0px))
+    }
+
+    .tip {
+        left: 50%;
+        bottom: calc(100% + 16px);
+        transform: translate(-50%, 6px)
+    }
+
+    .dock-link:hover .tip,
+    .dock-link:focus-visible .tip {
+        transform: translate(-50%, 0)
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important
+    }
+}
