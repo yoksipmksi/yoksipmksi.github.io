@@ -1,0 +1,577 @@
+/* Hanya gaya yang tidak tersedia di Bootstrap: palet, posisi fixed, animasi, dan komponen dock. */
+:root,
+[data-bs-theme] {
+    --bg: #DCE6E3;
+    --card: #F7F9F6;
+    --ink: #1E2B33;
+    --mute: #4F5F66;
+    --line: rgba(30, 43, 51, .12);
+    --teal: #2F7F79;
+    --on: #fff;
+    --mint: #CFE6E2;
+    --lav: #DAD3F7;
+    --sun: #F7E6A8;
+    --sky: #CFE3F5;
+    --sh: 0 10px 30px rgba(30, 43, 51, .08);
+    --p1: #07163F;
+    --p2: #1746B8;
+    --g1: rgba(46, 230, 255, .26);
+    --g2: rgba(122, 92, 255, .30);
+    --hl: #F7E6A8;
+    --glow: none;
+    --ring: conic-gradient(from 200deg, #7FE9FF, #4F8CFF, #9B8CFF, #7FE9FF);
+    --fly: 220px;
+    --d: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+    --bs-body-font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --bs-body-line-height: 1.75;
+    --bs-body-bg: var(--bg);
+    --bs-body-color: var(--ink);
+    --bs-secondary-color: var(--mute);
+    --bs-border-color: var(--line)
+}
+
+/* Tema gelap: navy neon (--teal = warna aksen utama) */
+[data-bs-theme=dark] {
+    --bg: #040B1F;
+    --card: #08122B;
+    --ink: #E8F0FF;
+    --mute: #9DB2DB;
+    --line: rgba(90, 140, 255, .2);
+    --teal: #4F8CFF;
+    --on: #04102B;
+    --mint: #0D2A52;
+    --lav: #1C2670;
+    --sun: #0A3A66;
+    --sky: #14245A;
+    --sh: 0 10px 36px rgba(37, 99, 235, .28);
+    --p1: #050E2B;
+    --p2: #12388F;
+    --g1: rgba(46, 230, 255, .28);
+    --g2: rgba(79, 100, 255, .35);
+    --hl: rgba(46, 230, 255, .38);
+    --glow: 0 0 18px rgba(79, 140, 255, .65);
+    --ring: conic-gradient(from 200deg, #4F8CFF, #2EE6FF, #7A5CFF, #4F8CFF);
+    --bs-box-shadow-sm: 0 0 0 1px rgba(79, 140, 255, .3), 0 0 40px rgba(37, 99, 235, .22)
+}
+
+:root {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px)
+}
+
+:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px
+}
+
+h1,
+h2,
+h3,
+.font-display {
+    font-family: var(--d);
+    letter-spacing: -.02em
+}
+
+/* Warna */
+.bg-card {
+    background-color: var(--card) !important
+}
+
+.bg-mint {
+    background-color: var(--mint) !important
+}
+
+.bg-lav {
+    background-color: var(--lav) !important
+}
+
+.bg-sun {
+    background-color: var(--sun) !important
+}
+
+.bg-sky {
+    background-color: var(--sky) !important
+}
+
+.bg-teal {
+    background-color: var(--teal) !important
+}
+
+.text-teal {
+    color: var(--teal) !important
+}
+
+.text-butter {
+    color: #7FE9FF !important
+}
+
+.border-mint {
+    border-color: var(--mint) !important
+}
+
+.grad-teal {
+    background: radial-gradient(circle at 15% 0, var(--g1), transparent 48%), radial-gradient(circle at 100% 100%, var(--g2), transparent 46%), linear-gradient(160deg, var(--p1), var(--p2))
+}
+
+.btn-teal {
+    --bs-btn-bg: var(--teal);
+    --bs-btn-color: var(--on);
+    --bs-btn-border-color: var(--teal);
+    --bs-btn-hover-bg: var(--teal);
+    --bs-btn-hover-color: var(--on);
+    --bs-btn-hover-border-color: var(--teal);
+    --bs-btn-active-bg: var(--teal);
+    --bs-btn-active-color: var(--on);
+    --bs-btn-active-border-color: var(--teal)
+}
+
+.btn-mint {
+    --bs-btn-bg: var(--mint);
+    --bs-btn-color: var(--ink);
+    --bs-btn-border-color: var(--mint);
+    --bs-btn-hover-bg: var(--mint);
+    --bs-btn-hover-color: var(--ink);
+    --bs-btn-hover-border-color: var(--mint);
+    --bs-btn-active-bg: var(--mint);
+    --bs-btn-active-color: var(--ink);
+    --bs-btn-active-border-color: var(--mint)
+}
+
+/* Komponen kecil */
+.sq {
+    width: 44px;
+    height: 44px
+}
+
+.lift {
+    transition: transform .25s, box-shadow .25s, background .2s, color .2s
+}
+
+.lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sh)
+}
+
+.soc:hover {
+    background: #fff !important;
+    color: #0B1B4A !important
+}
+
+.mark-sun {
+    background: linear-gradient(transparent 62%, var(--hl) 62%);
+    padding: 0 .1em
+}
+
+.u-sun {
+    text-decoration-color: #7FE9FF;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 6px
+}
+
+.avatar-ring {
+    width: 150px;
+    height: 150px;
+    background: var(--ring);
+}
+
+.face {
+    background: #EFF5F3;
+    color: #2F7F79
+}
+
+.face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.fact-k {
+    flex: 0 0 4.6rem
+}
+
+.pulse {
+    width: .55rem;
+    height: .55rem;
+    background: #8FE3B0;
+    animation: pulse 2.2s infinite
+}
+
+@keyframes pulse {
+    to {
+        box-shadow: 0 0 0 9px rgba(143, 227, 176, 0)
+    }
+}
+
+.fl {
+    animation: fl 6s ease-in-out infinite
+}
+
+.fl-1 {
+    right: 0;
+    top: 0
+}
+
+.fl-2 {
+    right: 14%;
+    top: 42%;
+    animation-delay: -2s
+}
+
+.fl-3 {
+    right: 2%;
+    bottom: 6%;
+    animation-delay: -4s
+}
+
+@keyframes fl {
+    50% {
+        transform: translateY(-12px)
+    }
+}
+
+.mq {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)
+}
+
+.mq ul {
+    width: max-content;
+    animation: mq 32s linear infinite
+}
+
+.mq:hover ul {
+    animation-play-state: paused
+}
+
+@keyframes mq {
+    to {
+        transform: translateX(-50%)
+    }
+}
+
+.band {
+    height: 96px
+}
+
+.deco {
+    position: absolute;
+    right: 12px;
+    bottom: -14px;
+    font-size: 6rem;
+    line-height: 1;
+    opacity: .25
+}
+
+.path-item::before {
+    content: "";
+    position: absolute;
+    left: -2.9rem;
+    top: 1.4rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 5px var(--card)
+}
+
+/* .sec {
+    max-width: 780px
+} */
+
+/* Dock navigasi */
+.dock {
+    position: fixed;
+    z-index: 5;
+    background: color-mix(in srgb, var(--card) 82%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px)
+}
+
+.dock-link {
+    z-index: 1;
+    transition: color .25s
+}
+
+.dock-link:hover {
+    color: var(--ink) !important
+}
+
+.dock-link[aria-current] {
+    color: var(--on) !important
+}
+
+.thumb {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: var(--teal);
+    transition: transform .35s cubic-bezier(.3, .8, .3, 1), width .35s, height .35s
+}
+
+.tip {
+    background: var(--ink);
+    color: var(--card);
+    opacity: 0;
+    transition: opacity .2s, transform .2s
+}
+
+.dock-link:hover .tip,
+.dock-link:focus-visible .tip {
+    opacity: 1
+}
+
+@media (min-width:992px) {
+    .side {
+        position: fixed;
+        left: 24px;
+        top: calc(24px + env(safe-area-inset-top, 0px));
+        bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+        width: 340px;
+        z-index: 7
+    }
+
+    .side-body {
+        height: 100%;
+        overflow-y: auto;
+        scrollbar-width: none;
+        padding-top: calc((100vh - 48px) * .34)   /* posisi nama: makin besar angkanya makin ke bawah */
+    }
+
+    .side-body::-webkit-scrollbar {
+        display: none
+    }
+
+    /* Kontainer kanan ikut "fixed" seperti panel kiri: yang bergulir hanya isinya, kartunya tetap di tempat */
+    main {
+        position: fixed;
+        left: 388px;
+        right: 24px;
+        top: calc(24px + env(safe-area-inset-top, 0px));
+        bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+        padding: 0 128px 0 56px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: none
+    }
+
+    main::-webkit-scrollbar {
+        display: none
+    }
+
+    .sec {
+        min-height: calc(100vh - 48px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px))
+    }
+
+    .dock {
+        right: 42px;
+        top: 50%;
+        transform: translateY(-50%)
+    }
+
+    .tip {
+        right: calc(100% + 14px);
+        top: 50%;
+        transform: translate(8px, -50%)
+    }
+
+    .dock-link:hover .tip,
+    .dock-link:focus-visible .tip {
+        transform: translate(0, -50%)
+    }
+}
+
+@media (max-width:991.98px) {
+    main {
+        padding: 0 1.5rem 6rem
+    }
+
+    .sec {
+        min-height: 80vh
+    }
+
+    .dock {
+        left: 12px;
+        right: 12px;
+        bottom: calc(12px + env(safe-area-inset-bottom, 0px))
+    }
+
+    .tip {
+        left: 50%;
+        bottom: calc(100% + 16px);
+        transform: translate(-50%, 6px)
+    }
+
+    .dock-link:hover .tip,
+    .dock-link:focus-visible .tip {
+        transform: translate(-50%, 0)
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important
+    }
+}
+
+/* ---- Tambahan: tema, foto berpindah, tombol tema ---- */
+@media (max-width:991.98px) {
+    main {
+        overflow: hidden
+    }
+}
+
+@media (prefers-reduced-motion:no-preference) {
+    main {
+        scroll-behavior: smooth
+    }
+}
+
+.btn-teal,
+.thumb {
+    box-shadow: var(--glow)
+}
+
+[data-bs-theme=dark] body {
+    background: radial-gradient(60rem 40rem at 90% -10%, rgba(37, 99, 235, .32), transparent 60%), radial-gradient(50rem 40rem at 0 110%, rgba(46, 230, 255, .12), transparent 60%), var(--bg) fixed
+}
+
+[data-bs-theme=dark] h1,
+[data-bs-theme=dark] h2 {
+    text-shadow: 0 0 28px rgba(79, 140, 255, .5)
+}
+
+.dock-sep {
+    flex: none;
+    height: 1px;
+    margin: 2px 8px;
+    background: var(--line)
+}
+
+.theme-btn {
+    cursor: pointer
+}
+
+@media (max-width:991.98px) {
+    .dock .sq {
+        width: 40px;
+        height: 40px
+    }
+
+    .dock-sep {
+        width: 1px;
+        height: auto;
+        margin: 8px 2px
+    }
+}
+
+/* ---- Foto latar panel kiri (hitam putih bernuansa navy, bawahnya memudar) ---- */
+.hero-slot {
+    width: 100%;
+    /* max-width: 700px; */
+    aspect-ratio: 4 / 5
+}
+
+/* --p = 0 saat di hero (berwarna, tanpa fade) sampai 1 saat jadi latar panel (hitam putih navy + fade) */
+.side-photo {
+    --p: 1;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 50%;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    border-radius: calc(24px + 8px * var(--p));
+    /* -webkit-mask-image: linear-gradient(#000 calc(100% - 55% * var(--p)), transparent);
+    mask-image: linear-gradient(#000 calc(100% - 55% * var(--p)), transparent) */
+    --fade: 50%;   /* lebar fade di hero; makin besar makin lembut */
+    -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0, #000 calc(var(--fade) * (1 - var(--p))), #000 calc(100% - (var(--fade) + (55% - var(--fade)) * var(--p))), transparent 100%),
+        linear-gradient(to right, transparent 0, #000 calc(var(--fade) * (1 - var(--p))), #000 calc(100% - var(--fade) * (1 - var(--p))), transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to bottom, transparent 0, #000 calc(var(--fade) * (1 - var(--p))), #000 calc(100% - (var(--fade) + (55% - var(--fade)) * var(--p))), transparent 100%),
+        linear-gradient(to right, transparent 0, #000 calc(var(--fade) * (1 - var(--p))), #000 calc(100% - var(--fade) * (1 - var(--p))), transparent 100%);
+    mask-composite: intersect;
+}
+
+/* .side-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 28%;
+    filter: grayscale(var(--p)) contrast(1.08) brightness(calc(1 - .1 * var(--p)))
+} */
+
+.side-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 28%;
+    filter: grayscale(1) contrast(calc(1.22 - .14 * var(--p))) brightness(calc(1.18 - .28 * var(--p)))
+}
+
+.side-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1.5px rgba(127, 233, 255, calc(.85 - .85 * var(--p))), inset 0 0 30px rgba(79, 140, 255, calc(.5 - .5 * var(--p)))
+}
+
+/* .side-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(46, 230, 255, .38), rgba(23, 70, 184, .65));
+    mix-blend-mode: color;
+    opacity: var(--p)
+} */
+
+.side-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(46, 230, 255, calc(.5 - .12 * var(--p))), rgba(23, 70, 184, calc(.45 + .2 * var(--p))));
+    mix-blend-mode: color;
+    opacity: calc(.85 + .15 * var(--p))
+}
+
+.side-body {
+    position: relative;
+    z-index: 1;
+    padding-top: 210px
+}
+
+@media (min-width:992px) {
+    .side-body {
+        padding-top: calc((100vh - 48px) * .23)
+    }
+}
+
+@media (min-width:992px) {
+    .main-bg {
+        position: fixed;
+        left: 388px;
+        right: 24px;
+        top: calc(24px + env(safe-area-inset-top, 0px));
+        bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+        z-index: 1
+    }
+
+    main.bg-card.shadow-sm {
+        background: transparent !important;
+        box-shadow: none !important;
+        z-index: 8
+    }
+
+    .dock {
+        z-index: 9
+    }
+}

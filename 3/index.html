@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-bs-theme',t)}catch(e){}</script>
+    <title>127.0.0.1 — Portofolio &amp; CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="p-3 p-lg-4">
+
+    <aside class="side grad-teal text-white rounded-5 shadow-sm">
+        <!-- Foto: di layar xl ia terbang dari hero ke sini saat di-scroll; di layar kecil langsung tampil sebagai latar -->
+        <div class="side-photo" aria-hidden="true"><img src="img/a.jpg" alt=""></div>
+        <div class="side-body px-4 pb-4 d-flex flex-column gap-2">
+        <p class="font-display fs-1 fw-bold lh-1 mb-0 mt-2">Dhimas Indra Maulana</p>
+        <p class="fw-semibold text-butter mb-0">Developer Fullstack, dan keamanan</p>
+        <p class="small text-white opacity-75 mb-0">People call it engineering.. I call it making expensive problems with extra steps.</p>
+        <p class="small text-white opacity-75 mb-0">Ideas are many, but money is the main problem</p>
+        <span
+            class="d-inline-flex align-items-center gap-2 align-self-start px-3 py-1 mt-2 rounded-pill bg-white bg-opacity-10 small fw-medium"><i
+                class="pulse rounded-circle"></i>Terbuka untuk freelance</span>
+        <ul class="list-unstyled d-flex gap-2 mb-0">
+            <li><a class="soc lift sq d-flex align-items-center justify-content-center rounded-3 bg-white bg-opacity-10 text-white text-decoration-none fs-5"
+                    href="https://github.com/yoksipmksi" aria-label="GitHub"><i class="bi bi-github"></i></a></li>
+            <li><a class="soc lift sq d-flex align-items-center justify-content-center rounded-3 bg-white bg-opacity-10 text-white text-decoration-none fs-5"
+                    href="https://linkedin.com/in/dhimasindramaulana" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+            <li><a class="soc lift sq d-flex align-items-center justify-content-center rounded-3 bg-white bg-opacity-10 text-white text-decoration-none fs-5"
+                    href="https://instagram.com/y_oksipmksi" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+            <li><a class="soc lift sq d-flex align-items-center justify-content-center rounded-3 bg-white bg-opacity-10 text-white text-decoration-none fs-5"
+                    href="mailto:dhimasindramaulana@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a></li>
+        </ul>
+        <dl class="d-grid gap-2 mt-3 mb-0 small">
+            <div class="d-flex gap-3 px-3 py-2 rounded-3 bg-white bg-opacity-10">
+                <dt class="fact-k fw-medium opacity-75">Bahasa</dt>
+                <dd class="mb-0">Indonesia dan English</dd>
+            </div>
+            <div class="d-flex gap-3 px-3 py-2 rounded-3 bg-white bg-opacity-10">
+                <dt class="fact-k fw-medium opacity-75">Sistem</dt>
+                <dd class="mb-0">Windows dan Ubuntu</dd>
+            </div>
+            <div class="d-flex gap-3 px-3 py-2 rounded-3 bg-white bg-opacity-10">
+                <dt class="fact-k fw-medium opacity-75">Fokus</dt>
+                <dd class="mb-0">Fullstack, CTF</dd>
+            </div>
+        </dl>
+        <p class="small text-white opacity-50 mt-auto mb-0">© 2026 Dhimas Indra Maulana</p>
+        </div>
+    </aside>
+
+    <div class="main-bg bg-card rounded-5 shadow-sm d-none d-lg-block" aria-hidden="true"></div>
+
+    <main class="bg-card rounded-5 shadow-sm mt-3 mt-lg-0">
+
+        <section id="tentang" class="sec hero position-relative d-flex flex-column justify-content-center py-5">
+            <!-- <span
+                class="fl fl-1 position-absolute badge rounded-pill fs-6 fw-semibold shadow-sm text-body bg-lav d-none d-xl-block">Python</span>
+            <span
+                class="fl fl-2 position-absolute badge rounded-pill fs-6 fw-semibold shadow-sm text-body bg-sun d-none d-xl-block">CTF</span>
+            <span
+                class="fl fl-3 position-absolute badge rounded-pill fs-6 fw-semibold shadow-sm text-body bg-sky d-none d-xl-block">Next.js</span> -->
+            <div class="row">
+                <div class="col-xl-7">
+                    <h1 class="display-5 fw-bold lh-sm mb-4">Ada ide?.. Saya punya keterampilan.. Ada uang?.. Sekarang kita bicara.</h1>
+                    <p class="lead text-body-secondary">Saya developer mandiri yang bekerja di dua bidang sekaligus:
+                        fullstack developer, dan keamanan siber.</p>
+                    <p>Setiap proyek saya mulai dari masalah nyata, misalnya kas kelas yang berantakan atau latihan CTF
+                        yang butuh teman diskusi. Sambil membuat fiturnya, saya terbiasa memikirkan celahnya.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a class="btn btn-teal rounded-pill px-4 py-2 fw-semibold lift" href="#proyek">Lihat proyek</a>
+                        <a class="btn btn-mint rounded-pill px-4 py-2 fw-semibold lift" href="#kontak">Hubungi saya</a>
+                    </div>
+                </div>
+                <div class="col-xl-5 d-none d-xl-flex align-items-center justify-content-center">
+                    <div class="hero-slot" aria-hidden="true"></div>
+                </div>
+            </div>
+            <div class="row row-cols-2 row-cols-md-4 g-3 mt-4">
+                <div class="col">
+                    <div class="bg-mint rounded-4 p-3 h-100"><b
+                            class="d-block font-display fs-1 fw-bold lh-1">2</b><span
+                            class="small text-body-secondary">bidang utama</span></div>
+                </div>
+                <div class="col">
+                    <div class="bg-lav rounded-4 p-3 h-100"><b class="d-block font-display fs-1 fw-bold lh-1">6</b><span
+                            class="small text-body-secondary">proyek mandiri</span></div>
+                </div>
+                <div class="col">
+                    <div class="bg-sun rounded-4 p-3 h-100"><b class="d-block font-display fs-1 fw-bold lh-1">2</b><span
+                            class="small text-body-secondary">sistem operasi</span></div>
+                </div>
+                <div class="col">
+                    <div class="bg-sky rounded-4 p-3 h-100"><b class="d-block font-display fs-1 fw-bold lh-1">5</b><span
+                            class="small text-body-secondary">bahasa pemrograman</span></div>
+                </div>
+            </div>
+            <div class="mq overflow-hidden mt-4" aria-hidden="true">
+                <ul class="list-unstyled d-flex gap-2 mb-0">
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Python</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Flask</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">discord.py
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Gemini API
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Next.js</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Tailwind CSS
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Bootstrap
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">PostgreSQL
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Supabase
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">PHP</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">pedalboard
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Debian</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Python</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Flask</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">discord.py
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Gemini API
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Next.js</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Tailwind CSS
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Bootstrap
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">PostgreSQL
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Supabase
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">PHP</li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">pedalboard
+                    </li>
+                    <li class="badge rounded-pill border bg-transparent text-body-secondary fs-6 fw-medium">Ubuntu</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="keahlian" class="sec d-flex flex-column justify-content-center py-5">
+            <h2 class="display-6 fw-bold lh-sm mb-4"><span class="mark-sun">Keahlian</span></h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="col">
+                    <div class="bg-mint rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-filetype-py me-2"></i>Python</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Flask</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Django</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Jinja</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">discord.py</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Gemini API</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">pedalboard</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-lav rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-filetype-php me-2"></i>PHP</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Laravel</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Composer</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">WordPress</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Rest API</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Blade</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-sun rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-filetype-js me-2"></i>JS</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Node.js</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Jinja</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">TypeScript</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Discord.js</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-sky rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-phone me-2"></i>Flutter</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Dart</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Rest API</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-mint rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-window-stack me-2"></i>Frontend</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">HTML</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">CSS</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Bootstrap</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Tailwind</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Next.js</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Motion</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-lav rounded-4 p-4 h-100 lift">
+                        <h3 class="fs-4 fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i>Cyber Security</h3>
+                        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">CTF</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Forensics</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Reverse Engineering</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">OSINT</li>
+                            <li class="badge rounded-pill bg-card text-body fs-6 fw-medium">Incident Response</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek" class="sec d-flex flex-column justify-content-center py-5">
+            <h2 class="display-6 fw-bold lh-sm mb-4"><span class="mark-sun">Proyek</span></h2>
+            <div class="row row-cols-1 row-cols-md-2 g-3">
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-mint position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Bot Discord</span><i
+                                class="bi bi-robot deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">CipherMind</h3>
+                            <p class="card-text small text-body-secondary">Asisten tim CTF yang membantu menganalisis
+                                soal langsung di server Discord, ditenagai API Gemini.</p><span
+                                class="small fw-semibold text-teal">Python, discord.py, Gemini</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-lav position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Platform belajar</span><i
+                                class="bi bi-flag deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">Send</h3>
+                            <p class="card-text small text-body-secondary">Tempat latihan CTF dengan tantangan
+                                bertingkat, papan peringkat, panel admin, dan celah yang sengaja dipasang.</p><span
+                                class="small fw-semibold text-teal">Flask, SQL, Jinja</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-sun position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Alat audio</span><i
+                                class="bi bi-mic deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">Voice Changer</h3>
+                            <p class="card-text small text-body-secondary">Pengubah suara real-time dengan beberapa
+                                preset efek, siap dipakai bersama Discord.</p><span
+                                class="small fw-semibold text-teal">Python, pedalboard</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-sky position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Website keuangan</span><i
+                                class="bi bi-wallet2 deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">Kas Kelas</h3>
+                            <p class="card-text small text-body-secondary">Kas dengan peran admin dan siswa, denda
+                                otomatis, pembayaran QRIS, dan unggah bukti.</p><span
+                                class="small fw-semibold text-teal">Flask, Supabase, Vercel</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-mint position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Aplikasi bisnis</span><i
+                                class="bi bi-graph-up-arrow deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">Catatan Penjualan</h3>
+                            <p class="card-text small text-body-secondary">Dashboard transaksi, produksi, stok, piutang,
+                                dan saldo untuk usaha cheesecake.</p><span class="small fw-semibold text-teal">Flask,
+                                Jinja, Bootstrap</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 bg-card border rounded-4 overflow-hidden lift">
+                        <div class="band bg-lav position-relative overflow-hidden p-3"><span
+                                class="badge rounded-pill bg-card text-body fw-semibold">Framework</span><i
+                                class="bi bi-braces deco"></i></div>
+                        <div class="card-body p-4">
+                            <h3 class="card-title fs-5 fw-bold">Framework PHP</h3>
+                            <p class="card-text small text-body-secondary">Framework buatan sendiri yang terinspirasi
+                                Laravel tapi lebih ringan, dengan frontend Tailwind.</p><span
+                                class="small fw-semibold text-teal">PHP, Tailwind CSS</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="layanan" class="sec d-flex flex-column justify-content-center py-5">
+            <h2 class="display-6 fw-bold lh-sm mb-4"><span class="mark-sun">Yang bisa saya kerjakan</span></h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="col">
+                    <div class="bg-mint rounded-4 p-4 h-100 lift">
+                        <div
+                            class="sq bg-card rounded-3 d-flex align-items-center justify-content-center fs-4 text-teal mb-3">
+                            <i class="bi bi-code-slash"></i></div>
+                        <h3 class="fs-5 fw-bold">Web dan aplikasi</h3>
+                        <p class="small text-body-secondary mb-0">Dari landing page sampai aplikasi dengan basis data,
+                            login, dan dashboard.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-lav rounded-4 p-4 h-100 lift">
+                        <div
+                            class="sq bg-card rounded-3 d-flex align-items-center justify-content-center fs-4 text-teal mb-3">
+                            <i class="bi bi-terminal"></i></div>
+                        <h3 class="fs-5 fw-bold">Bot dan otomasi</h3>
+                        <p class="small text-body-secondary mb-0">Bot Discord, skrip pengolah data, dan alat kecil yang
+                            menghemat waktu.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-sky rounded-4 p-4 h-100 lift">
+                        <div
+                            class="sq bg-card rounded-3 d-flex align-items-center justify-content-center fs-4 text-teal mb-3">
+                            <i class="bi bi-shield-lock"></i></div>
+                        <h3 class="fs-5 fw-bold">Keamanan</h3>
+                        <p class="small text-body-secondary mb-0">Tantangan CTF, platform latihan, dan pengecekan celah
+                            umum pada aplikasi web.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jalur" class="sec d-flex flex-column justify-content-center py-5">
+            <h2 class="display-6 fw-bold lh-sm mb-4"><span class="mark-sun">Jalur belajar</span></h2>
+            <ol class="list-unstyled border-start border-3 border-mint ms-2 ps-4 d-grid gap-3 mb-0">
+                <li class="path-item position-relative bg-mint rounded-4 px-4 py-3">
+                    <h3 class="fs-5 fw-bold">Mulai dari tampilan</h3>
+                    <p class="small text-body-secondary mb-0">Membuat halaman portofolio pertama dengan HTML, CSS, dan
+                        Bootstrap.</p>
+                </li>
+                <li class="path-item position-relative bg-lav rounded-4 px-4 py-3">
+                    <h3 class="fs-5 fw-bold">Beralih ke Backend</h3>
+                    <p class="small text-body-secondary mb-0">Menulis aplikasi web, bot, dan alat otomasi untuk
+                        kebutuhan sehari-hari.</p>
+                </li>
+                <li class="path-item position-relative bg-mint rounded-4 px-4 py-3">
+                    <h3 class="fs-5 fw-bold">Masuk dunia keamanan</h3>
+                    <p class="small text-body-secondary mb-0">Ikut latihan CTF, mempelajari celah web, lalu membuat
+                        platform latihan sendiri.</p>
+                </li>
+                <li class="path-item position-relative bg-lav rounded-4 px-4 py-3">
+                    <h3 class="fs-5 fw-bold">Sekarang</h3>
+                    <p class="small text-body-secondary mb-0">Mengerjakan proyek mandiri dari basis data sampai
+                        antarmuka.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="kontak" class="sec d-flex flex-column justify-content-center py-5">
+            <h2 class="display-6 fw-bold lh-sm mb-4"><span class="mark-sun">Kontak</span></h2>
+            <div class="grad-teal text-white rounded-5 p-4 p-md-5">
+                <p class="opacity-75">Punya ide, proyek, atau butuh teman mabar CTF? Ceritakan singkat apa yang
+                    ingin dibuat.</p>
+                <a class="u-sun d-inline-flex align-items-center gap-3 text-white fw-bold font-display fs-3 text-decoration-underline text-break"
+                    href="mailto:dhimasindramaulana@gmail.com"><i class="bi bi-envelope"></i>dhimasindramaulana@gmail.com</a>
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                    <a class="btn btn-outline-light btn-sm rounded-pill px-3" href="https://github.com/yoksipmksi"><i
+                            class="bi bi-github me-1"></i>GitHub</a>
+                    <a class="btn btn-outline-light btn-sm rounded-pill px-3" href="https://linkedin.com"><i
+                            class="bi bi-linkedin me-1"></i>LinkedIn</a>
+                    <a class="btn btn-outline-light btn-sm rounded-pill px-3" href="https://instagram.com/y_oksipmksi"><i
+                            class="bi bi-instagram me-1"></i>Instagram</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="small text-body-secondary pb-4">Dibuat dengan tangan dan sedikit kopi. © 2026 Dhimas Indra Maulana</footer>
+    </main>
+
+    <nav class="dock d-flex flex-row flex-lg-column justify-content-around gap-1 p-2 rounded-4 border shadow-sm"
+        aria-label="Navigasi bagian">
+        <span class="thumb rounded-3"></span>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#tentang" aria-current="true"><i class="bi bi-person fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Tentang</span></a>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#keahlian"><i class="bi bi-lightning-charge fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Keahlian</span></a>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#proyek"><i class="bi bi-folder2-open fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Proyek</span></a>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#layanan"><i class="bi bi-briefcase fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Layanan</span></a>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#jalur"><i class="bi bi-signpost-split fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Jalur</span></a>
+        <a class="dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 text-body-secondary text-decoration-none"
+            href="#kontak"><i class="bi bi-envelope fs-5"></i><span
+                class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Kontak</span></a>
+        <span class="dock-sep"></span>
+        <button type="button" class="theme-btn dock-link sq position-relative d-flex align-items-center justify-content-center rounded-3 border-0 bg-transparent text-body-secondary" aria-label="Ganti tema terang/gelap" aria-pressed="false"><i class="bi bi-moon-stars fs-5"></i><span class="tip position-absolute text-nowrap pe-none rounded-pill px-3 py-1 small fw-medium shadow-sm">Tema gelap</span></button>
+    </nav>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
